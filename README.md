@@ -55,7 +55,7 @@ import {
 - **Row 3**: Head construction — Loomis 3/4, Loomis turned, Asaro planes, simple oval, Loomis nodded
 - **Row 4**: Gesture line of action, gesture + rhythm curves, essential landmarks, full landmarks, combined layers
 
-Regenerate with `node render-test-figure.cjs` (requires `canvas` dev dependency).
+Source: [`test-renders/figure-layers.genart`](test-renders/figure-layers.genart). Regenerate with `bash test-renders/render.sh`.
 
 ## Layer Types (5)
 

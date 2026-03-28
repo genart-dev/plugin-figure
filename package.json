@@ -1,6 +1,6 @@
 {
   "name": "@genart-dev/plugin-figure",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Figure drawing construction plugin for genart.dev — mannequins, proportions, gesture, head construction, landmarks",
   "type": "module",
   "main": "./dist/index.cjs",

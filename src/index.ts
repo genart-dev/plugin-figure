@@ -9,7 +9,7 @@ import { figureMcpTools } from "./figure-tools.js";
 const figurePlugin: DesignPlugin = {
   id: "figure",
   name: "Figure Drawing",
-  version: "0.1.0",
+  version: "0.2.0",
   tier: "free",
   description:
     "Figure drawing construction tools: mannequins, proportion grids, gesture lines, head construction, anatomical landmarks.",
@@ -41,6 +41,7 @@ export { gestureLayerType } from "./gesture-layer.js";
 export { headLayerType } from "./head-layer.js";
 export { landmarksLayerType } from "./landmarks-layer.js";
 export { figureMcpTools } from "./figure-tools.js";
+export { computeActionLine, computeCenterOfGravity, computeSupportBase, isBalanced } from "./action-line.js";
 export { stickRenderer } from "./mannequin/stick.js";
 export { beanRenderer } from "./mannequin/bean.js";
 export { blocksRenderer } from "./mannequin/blocks.js";
